@@ -19,6 +19,7 @@ Claude は Google Drive コネクタ経由でこのアカウント (`gurii.gabre
 - `scripts/generate-knowledge-index.js` — `data/knowledge-index.json` を再生成する Node スクリプト。tasks.json/requirements.json は public リポジトリの raw content なので認証不要。内容（items/knownRepos）に変化が無ければ `generatedAt` を据え置き、無意味な差分コミットを避ける。
 - `.github/workflows/update-knowledge-index.yml` — 上記スクリプトを毎日自動実行し、変更があれば `data/knowledge-index.json` をコミット・push する GitHub Actions ワークフロー（`workflow_dispatch` で手動実行も可能）。
 - `gas/update-spreadsheets.gs` — 専用の Drive フォルダ内のショートカットからスプレッドシート一覧を解決し、`data/spreadsheets.json` を GitHub Contents API 経由で直接コミット・更新する Google Apps Script。時間主導トリガーで毎日自動実行される（デプロイ手順は後述）。
+- `data/app-knowledge-links.json` — 📊ナレッジデータ一覧に分類「アプリ内ナレッジ」として合流させる、各アプリのナレッジ画面へのリンク(手動管理、2026-12-28〜)。`data/spreadsheets.json` はGASが全件上書きするため、Driveにない項目はここで別管理する(`data/spreadsheet-labels.json` と同じ考え方)。`description` を入れるとタイトルの下に表示され、検索対象にもなる。📱アプリ一覧タブには出さない。現在は Check Sheet & Knowledge(gurii-gabreh/sn-check-knowledge)のServiceNowナレッジ画面の1件。
 
 ## 一覧の更新方法
 

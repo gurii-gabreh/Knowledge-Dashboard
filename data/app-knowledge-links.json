@@ -1,0 +1,15 @@
+{
+  "description": "📊ナレッジデータ一覧に「アプリ内ナレッジ」として合流させる、各アプリの中にあるナレッジ画面へのリンク(手動管理)。data/spreadsheets.jsonはGASが毎日全件上書きで自動生成するため、Driveにないこれらの項目はここで別管理する(data/spreadsheet-labels.jsonと同じ考え方)。2026-12-28追加、ユーザー指示「マネージャアプリのナレッジデータ一覧に、今回のナレッジページのURLと説明追加でいいよ」。",
+  "items": [
+    {
+      "id": "app-servicenow-knowledge",
+      "title": "ServiceNow ナレッジ(Check Sheet & Knowledge)",
+      "url": "https://gurii-gabreh.github.io/sn-check-knowledge/knowledge.html",
+      "category": "アプリ内ナレッジ",
+      "owner": "gurii.gabreh.0516@gmail.com",
+      "shared": false,
+      "modifiedTime": "2026-12-28T03:00:00.000Z",
+      "description": "ServiceNowの実装で使うナレッジ(一般化した知識・参考コード)。Check Sheet & Knowledgeアプリのナレッジ画面で、検索・分類の絞り込み・関係するチェック項目の確認・追加ができます。"
+    }
+  ]
+}
